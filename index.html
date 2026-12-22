@@ -341,6 +341,7 @@
 
 <script>
 const SECTIONS = [
+  /* Rebuttal section (hidden)
   {
     id: "rebuttal",
     tag: "Rebuttal",
@@ -382,6 +383,7 @@ const SECTIONS = [
       },
     ]
   },
+  */
   {
     id: "overview",
     tag: "Fig. 1",
@@ -397,7 +399,7 @@ const SECTIONS = [
             { name: "❌ Unnatural Appearance", src: "fig1_overview/leakage_3.mp4" },
           ] },
           { name: "CMC (Ours)", ours:true, pairs: [
-            { caption: "✅ Diverse Samples", items: [ { src: "fig1_overview/ours_panda_1.mp4" }, { src: "fig1_overview/ours_panda_2.mp4" } ] },
+            { caption: "✅ Diverse Samples", items: [ { src: "rebuttal/motion_speed/ours4.mp4" }, { src: "fig1_overview/ours_panda_1.mp4" } ] },
             { caption: "✅ Diverse Prompts", items: [ { src: "fig1_overview/ours_eagle.mp4" }, { src: "fig1_overview/ours_lion.mp4" } ] },
           ] },
         ]
@@ -581,6 +583,26 @@ const SECTIONS = [
           { prompt: "“A fox walking through a forest”", ref: "appendix/more_results/fox_ref.mp4", ours: "appendix/more_results/fox.mp4" },
           { prompt: "“A subway train approaching station”", ref: "appendix/more_results/subway_ref.mp4", ours: "appendix/more_results/subway.mp4" },
           { prompt: "“A bear looking ahead”", ref: "appendix/more_results/bear_ref.mp4", ours: "appendix/more_results/bear.mp4"},
+        ]
+      },
+    ]
+  },
+  {
+    id: "diff-obj",
+    tag: "Appendix",
+    title: "Different Object",
+    rows: [
+      {
+        tiers: [
+          [
+            { name: "Reference", items: ["rebuttal/diff_obj/ref.mp4"] },
+            { name: "CMC (Ours)", ours: true, items: ["rebuttal/diff_obj/ours1.mp4", "rebuttal/diff_obj/ours2.mp4", "rebuttal/diff_obj/ours3.mp4"] },
+          ],
+          [
+            { name: "MotionDirector",  items: ["rebuttal/diff_obj/md1.mp4", "rebuttal/diff_obj/md2.mp4"] },
+            { name: "MotionInversion", items: ["rebuttal/diff_obj/mi1.mp4", "rebuttal/diff_obj/mi2.mp4"] },
+            { name: "DeT",             items: ["rebuttal/diff_obj/det1.mp4", "rebuttal/diff_obj/det2.mp4"] },
+          ],
         ]
       },
     ]
